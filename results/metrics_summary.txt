@@ -1,0 +1,20 @@
+
+Model: WaferCNN (3-block CNN + BCEWithLogitsLoss)
+Dataset: MixedWM38 (38,015 wafer maps, 52x52, 38 classes → 8 binary labels)
+Training: 30 epochs, Adam lr=1e-3, early stopping patience=7
+Device: NVIDIA MX450 (CUDA)
+
+Test Set Performance:
+- Mean F1:         0.9839
+- Exact Match Acc: 0.9604
+- Test Loss:       0.0192
+
+Per-Class F1:
+- Center:    1.0000 (support=2587)
+- Donut:     1.0000 (support=2377)
+- Edge-Loc:  0.9849 (support=2605)
+- Edge-Ring: 0.9927 (support=2404)
+- Loc:       0.9930 (support=3604)
+- Near-Full: 0.9412 (support=34)
+- Scratch:   0.9764 (support=3713)
+- Random:    0.9833 (support=179)

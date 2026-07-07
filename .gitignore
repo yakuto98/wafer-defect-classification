@@ -1,0 +1,4 @@
+*.ipynb
+*.npz
+*.pdf
+src/__pycache__/
